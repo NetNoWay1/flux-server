@@ -1,0 +1,3 @@
+module flux-server
+
+go 1.26.1
